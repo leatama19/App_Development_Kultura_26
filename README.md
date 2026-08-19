@@ -32,6 +32,5 @@ Creating a central place for the community and making it easier for users to fin
 ## Project Structure
 
 The `app` folder contains the different screens and routes used within the application.
-The `assets` folder contains project assets.
-
+The remaining files and folders are supporting files from the React Native and Expo project
 
